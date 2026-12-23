@@ -5,6 +5,8 @@ writes the decoded string plus one LF to /output/<id>.out.
 Small inputs take a plain scan; large ones split letters from counts
 with bytes.translate (both C loops) and expand into a bytearray.
 No regex: importing re costs more than decoding a short line.
+Revision: drop the compiled __pycache__ artifact from the repo;
+the decoder itself and its output are unchanged.
 """
 from os import listdir, makedirs
 
